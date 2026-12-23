@@ -1,0 +1,14 @@
+# Never commit OAuth secrets or generated tokens
+client_secrets.json
+youtube_token.json
+drive_token.json
+token.json
+*.env
+.env
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
