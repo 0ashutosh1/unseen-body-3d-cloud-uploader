@@ -58,3 +58,4 @@ Then Actions → Unseen Body 3D Cloud Auto-Uploader → Run workflow.
   rules still apply.
 - If Google revokes a refresh token, regenerate that service token and replace
   its GitHub secret.
+# unseen-body-3d-cloud-uploader
